@@ -7,6 +7,7 @@
 
 ## 2. What we completed this week:
 
+- Add governance repo (project list / tsc-member list / PTL etc, has been committed)
 - Created albany branches for each repo, as the first release preparation
 - Config github actions which used for gating & CI
 
@@ -14,7 +15,8 @@
 
 ### 3.1 Project updates
 
-- Cerebrum/governance fully transfer to github
+- Add governance repo
+- Cerebrum fully transfer to github
 - Other projects on the way
 
 ### 3.2 Release the first version: Albany
@@ -39,6 +41,10 @@
 - Users can find cameras from central portal, & see the video stream by click the camera icon
 - Roadside equipments can report CPU/Memory usage during reporting its running status
 - etc...
+
+### 3.6 PTI framework
+
+- Project Testing Interface
 
 ## 4. How to contact the TC:
 
