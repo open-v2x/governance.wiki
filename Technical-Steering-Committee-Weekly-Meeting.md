@@ -13,11 +13,11 @@
 
 ## 3. Activities In progress:
 
-### 3.1 Project updates
+### 3.1 List feature backlogs
 
-- Add governance repo
-- Cerebrum fully transfer to github
-- Other projects on the way
+- Users can find cameras from central portal, & see the video stream by click the camera icon
+- Roadside equipments can report CPU/Memory usage during reporting its running status
+- etc...
 
 ### 3.2 Release the first version: Albany
 
@@ -32,21 +32,18 @@
 - development
 - etc...
 
-### 3.4 Github auto sync to gitee
 
-- github actions
+## 4. Wish list:
 
-### 3.5 List feature backlogs
+### 4.1 Github auto sync to gitee
 
-- Users can find cameras from central portal, & see the video stream by click the camera icon
-- Roadside equipments can report CPU/Memory usage during reporting its running status
-- etc...
+- github actions 
 
-### 3.6 PTI framework
+### 4.2 PTI framework
 
 - Project Testing Interface
 
-## 4. How to contact the TC:
+## 5. How to contact the TC:
 
 If you would like to discuss or give feedback to TSC, you can reach out to us in multiple ways:
 
