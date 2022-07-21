@@ -36,14 +36,14 @@
 
 ### 3.5 List feature backlogs
 
-- 从中心云上找到摄像头，点击之后能看到对应的视频流
-- 路侧设备硬件信息上报（在上报运行状态时同步上报 CPU/Memory 使用信息等）
+- Users can find cameras from central portal, & see the video stream by click the camera icon
+- Roadside equipments can report CPU/Memory usage during reporting its running status
 - etc...
 
 ## 4. How to contact the TC:
 
 If you would like to discuss or give feedback to TSC, you can reach out to us in multiple ways:
 
-1. Email: you can send the email with tag [tc][topic] to <tsc@openv2x.org>, or @wuwenxiang in the community wechat group.
-2. Weekly meeting: The Technical Steering Committee conduct a weekly meeting every Thursday 14:00 UTC+8 (Will open discussion from August, 31, 2022)
+1. Email: you can send the email with tag [tc][topic] to <tsc@openv2x.org>.
+2. Weekly meeting: The TSC conduct a weekly meeting every Thursday 14:00 UTC+8
 3. Ping us @OpenV2X社区助手 in the community wechat group.
