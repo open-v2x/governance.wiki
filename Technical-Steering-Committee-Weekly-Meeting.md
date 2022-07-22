@@ -7,7 +7,7 @@
 
 ## 2. What we completed this week:
 
-- Add governance repo (project list / tsc-member list / PTL etc, has been committed)
+- Add governance repo: [project list / tsc-member list / PTL etc](https://github.com/open-v2x/governance/tree/master/reference)
 - Created albany branches for each repo, as the first release preparation
 - Config github actions which used for gating & CI
 
