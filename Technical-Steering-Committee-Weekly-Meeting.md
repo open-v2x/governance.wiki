@@ -1,8 +1,30 @@
-# Weekly Meeting - 20220720
+# How to contact the TC:
+
+If you would like to discuss or give feedback to TSC, you can reach out to us in multiple ways:
+
+1. Email: you can send the email with tag [tc][topic] to <tsc@openv2x.org>.
+2. Weekly meeting: The TSC conduct a weekly meeting every Thursday 14:00 UTC+8
+3. Ping us @OpenV2X社区助手 in the community wechat group.
+
+# Weekly Meeting - 20220728
 
 ## 1. TSC Meetings:
 
-- We had this week's meeting on 20th July.
+## 2. What we completed this week:
+
+- Add commitlint / dprint / sync2gitee github action workflows
+- Finished albany testing & release albany version
+- User guide documents update
+
+## 3. Activities In progress:
+
+## 4. Wish list:
+
+# Weekly Meeting - 20220721
+
+## 1. TSC Meetings:
+
+- We had this week's meeting on 21th July.
 - Next TC weekly meeting will be on 28 July Thursday at 14:00 UTC+8, feel free to mail your interested topics to <tsc@openv2x.org> with tag with tag [tc][topic] (mail group on the way), or @OpenV2X社区助手 in the community wechat group.
 
 ## 2. What we completed this week:
@@ -42,11 +64,3 @@
 ### 4.2 PTI framework
 
 - Project Testing Interface
-
-## 5. How to contact the TC:
-
-If you would like to discuss or give feedback to TSC, you can reach out to us in multiple ways:
-
-1. Email: you can send the email with tag [tc][topic] to <tsc@openv2x.org>.
-2. Weekly meeting: The TSC conduct a weekly meeting every Thursday 14:00 UTC+8
-3. Ping us @OpenV2X社区助手 in the community wechat group.
