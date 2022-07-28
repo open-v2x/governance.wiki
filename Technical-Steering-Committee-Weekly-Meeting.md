@@ -10,15 +10,26 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 
 ## 1. TSC Meetings:
 
+- We had this week's meeting on 28 July.
+- Next TC weekly meeting will be on 4 August Thursday at 14:00 UTC+8, feel free to mail your interested topics to <tsc@openv2x.org> with tag with tag [tc][topic] (mail group on the way), or @OpenV2X社区助手 in the community wechat group.
+
 ## 2. What we completed this week:
 
-- Add commitlint / dprint / sync2gitee github action workflows
-- Finished albany testing & release albany version
-- User guide documents update
+1. Add commitlint/dprint/sync2gitee/unittest... github action workflows
+1. Create project to show issue board <https://github.com/orgs/open-v2x/projects/3/>
+1. Refact all-in-one installation scripts, add "set -e" <https://github.com/open-v2x/docs/pull/11> & connect service with 127.0.0.1 rather than external IP <https://github.com/open-v2x/docs/issues/10>
+1. [Albany] Fix bug cerebrum startup crash <https://github.com/open-v2x/cerebrum/issues/18>
+1. Docs EN->CN, & bug fix: <https://github.com/open-v2x/docs/issues/2>
 
 ## 3. Activities In progress:
 
+1. Albany testing & will release Albany version on 31 July
+1. User guide: en -> cn
+
 ## 4. Wish list:
+
+1. Development Guide
+1. Move wish list to [project issue dashboard](https://github.com/orgs/open-v2x/projects/3/)
 
 # Weekly Meeting - 20220721
 
