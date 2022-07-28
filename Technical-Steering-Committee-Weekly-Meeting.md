@@ -1,4 +1,4 @@
-# How to contact the TC:
+# How to contact the TSC:
 
 If you would like to discuss or give feedback to TSC, you can reach out to us in multiple ways:
 
@@ -64,7 +64,6 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 - trouble shooting
 - development
 - etc...
-
 
 ## 4. Wish list:
 
