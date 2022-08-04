@@ -6,6 +6,28 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 2. Weekly meeting: The TSC conduct a weekly meeting every Thursday 14:00 UTC+8
 3. Ping us @OpenV2X社区助手 in the community wechat group.
 
+# Weekly Meeting - 20220804
+
+## 1. TSC Meetings:
+
+- We had this week's meeting on 04 July.
+- Next TC weekly meeting will be on 11 August Thursday at 14:00 UTC+8, feel free to mail your interested topics to <tsc@openv2x.org> with tag with tag [tc][topic] (mail group on the way), or @OpenV2X社区助手 in the community wechat group.
+
+## 2. What we completed this week:
+
+1. Albany testing & will release Albany version
+1. Development docs for dandelion & centerview
+1. Finish CD workflows with github actions
+
+## 3. Activities In progress:
+
+1. Development docs for cerebrum / edgeview / roadmocker
+1. Consider how to adapt different RSU devices
+
+## 4. Wish list:
+
+1. TCP Service to save / analyze / proxy video stream
+
 # Weekly Meeting - 20220728
 
 ## 1. TSC Meetings:
