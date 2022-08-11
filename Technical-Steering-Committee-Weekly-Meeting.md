@@ -28,7 +28,7 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 
 ## 1. TSC Meetings:
 
-- We had this week's meeting on 04 July.
+- We had this week's meeting on 04 August.
 - Next TC weekly meeting will be on 11 August Thursday at 14:00 UTC+8, feel free to mail your interested topics to <tsc@openv2x.org> with tag with tag [tc][topic] (mail group on the way), or @OpenV2X社区助手 in the community wechat group.
 
 ## 2. What we completed this week:
