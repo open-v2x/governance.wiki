@@ -15,9 +15,10 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 ## 2. Activities In progress:
 1. Discussion about the supporting different RSU devices solutions
 2. TCP Service to save / proxy video stream
+3. Cerebrum docs
 
 ## 3. Wish list:
-N/A
+Slack meeting program
 
 # Weekly Meeting - 20220811
 
