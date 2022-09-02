@@ -6,6 +6,25 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 2. Weekly meeting: The TSC conduct a weekly meeting every Thursday 14:00 UTC+8
 3. Ping us @OpenV2X社区助手 in the community wechat group.
 
+# Weekly Meeting - 20220902
+
+## 1. What we completed this week:
+
+1. [fix] algorithm service stops when sent RSM data is empty or incorrectly formatted
+2. [fix] Central site can't connect to Edge Site
+3. [fix] Center will not show newly added RSU
+
+## 2. Activities In progress:
+
+1. Lidar device management API
+2. Cerebrum refactor: Algorithms will be modified as plug-in
+3. TCP Service to save / proxy video stream
+4. Cerebrum docs
+
+## 3. Wish list:
+
+1. Slack meeting program
+
 # Weekly Meeting - 20220825
 
 ## 1. What we completed this week:
