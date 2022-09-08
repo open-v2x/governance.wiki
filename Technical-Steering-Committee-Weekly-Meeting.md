@@ -6,6 +6,23 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 2. Weekly meeting: The TSC conduct a weekly meeting every Thursday 14:00 UTC+8
 3. Ping us @OpenV2X社区助手 in the community wechat group.
 
+# Weekly Meeting - 20220908
+
+## 1. What we completed this week:
+
+1. Discussion about the deployment roadmap for OpenV2X
+
+## 2. Activities In progress:
+
+1. Lidar device management API
+2. Cerebrum refactor: Algorithms will be modified as plug-in
+3. TCP Service to save / proxy video stream
+4. Cerebrum docs
+
+## 3. Wish list:
+
+1. Slack meeting program
+
 # Weekly Meeting - 20220902
 
 ## 1. What we completed this week:
