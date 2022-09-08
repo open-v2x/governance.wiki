@@ -12,6 +12,9 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 
 1. Discussion about the deployment roadmap for OpenV2X
 
+    - The definition of success for OpenV2X: improvement for traffic management in real scenarios -> real cases(make money to show its value) & common stacks/interfaces for vendors.
+    - How to do: compatibility with RSEs & hot-plugin algorithm functions
+
 ## 2. Activities In progress:
 
 1. Lidar device management API
