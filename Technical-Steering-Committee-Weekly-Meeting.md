@@ -25,7 +25,7 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 3. Organizing algorithmic data
 4. CI/CD data presentation
 5. database backup，how to deploy
-6. Technical documentation
+6. Write technical documentation
 7. Migration test cases
 
 ## 3. Wish list:
