@@ -7,6 +7,32 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 3. Ping us @OpenV2X社区助手 in the community wechat group.
 
 
+# Weekly Meeting - 20220922
+
+## 1. What we completed this week:
+
+1. Algorithm plug-in refactoring
+2. Signal light device management API
+3. Stream data access, storage, parsing, and output
+4. Organize OpenV2X roadmap
+5. Migration test cases
+6. Discuss the next design ideas of OpenV2X
+
+## 2. Activities In progress:
+
+1. Signal light device management API
+2. Output stream data
+3. Organizing algorithmic data
+4. CI/CD data presentation
+5. database backup，how to deploy
+6. Technical documentation
+7. Migration test cases
+
+## 3. Wish list:
+
+1. Slack meeting program
+
+
 # Weekly Meeting - 20220915
 
 ## 1. What we completed this week:
@@ -32,6 +58,8 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 ## 3. Wish list:
 
 1. Slack meeting program
+
+
 # Weekly Meeting - 20220908
 
 ## 1. What we completed this week:
