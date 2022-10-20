@@ -6,6 +6,33 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 2. Weekly meeting: The TSC conduct a weekly meeting every Thursday 14:00 UTC+8
 3. Ping us @OpenV2X社区助手 in the community wechat group.
 
+
+# Weekly Meeting - 20221020
+
+## 1. What we completed this week:
+
+1. CI/CD data presentation
+2. Analysis of Lidar Data
+3. Output radar data stream access test case
+4. Draw radar cloud point map at the front end
+5. Output camera video stream access test case
+6. Multi intersection CD minimization of HippoCampus
+7. Organize the requirements document of camera video stream access function
+8. Organize the requirements document of radar data stream access function
+
+## 2. Activities In progress:
+
+1. Multi channel radar data access
+2. Merge the pages of edgeview and centerview
+3. Center view shows radar point cloud image and camera video
+4. Function test of radar point cloud image
+5. Function test of camera video
+6. Regression of bugs found in version beihai
+
+## 3. Wish list:
+
+1. Slack meeting program
+
 # Weekly Meeting - 20221013
 
 ## 1. What we completed this week:
