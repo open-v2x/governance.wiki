@@ -7,6 +7,30 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 3. Ping us @OpenV2X社区助手 in the community wechat group.
 
 
+# Weekly Meeting - 20221027
+
+## 1. What we completed this week:
+
+1. Multi channel radar data access
+2. Center view shows radar point cloud image and camera video
+3. Function test of camera video
+4. Regression of bugs found in version beihai 
+
+## 2. Activities In progress:
+
+1. Center view shows radar point cloud image and camera video
+2. Function test of radar point cloud image
+3. Function test of camera video
+4. Regression of bugs found in version beihai
+5. Optimize video processing code
+6. Openv2x official website construction：stackalytics.openv2x. Net domain name address
+7. Export version beihai introduction article
+8. Export funtion list of version beihai
+
+## 3. Wish list:
+
+1. Slack meeting program
+
 # Weekly Meeting - 20221020
 
 ## 1. What we completed this week:
