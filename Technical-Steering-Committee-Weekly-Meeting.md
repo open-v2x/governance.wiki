@@ -7,6 +7,36 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 3. Ping us @OpenV2X社区助手 in the community wechat group.
 
 
+# Weekly Meeting - 20221103
+
+## 1. What we completed this week:
+
+1. Output 3D effect of radar point cloud image.
+2. Function test of radar cloud point map
+3. Openv2x official website construction:
+    - stackalytics.openv2x. Net domain name address
+    - Update a press release
+4. Output radar engineering scheme and document
+5. Replace livego service with lalserver
+6. Bugs fix:
+    - Creating a new RSU, replacing the installation area,centerview does not display the correct RSU installation address
+    - install.sh executes too fast, and the dandelion is not ready, leading to the failure of token acquisition and the failure of edge site configuration
+7. Designing edgeview and centerview pages
+
+## 2. Activities In progress:
+
+1. Solving bugs related to camera
+2. Solving the bug of the centerview trolley
+3. Designing map pages
+4. How to generate JSON format documents based on bitmap images of actual maps
+5. Export version beihai introduction article
+6. Export funtion list of version beihai
+
+## 3. Wish list:
+
+1. Slack meeting program 
+
+
 # Weekly Meeting - 20221027
 
 ## 1. What we completed this week:
