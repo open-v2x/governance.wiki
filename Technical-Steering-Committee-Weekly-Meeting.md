@@ -6,6 +6,40 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 2. Weekly meeting: The TSC conduct a weekly meeting every Thursday 14:00 UTC+8
 3. Ping us @OpenV2X社区助手 in the community wechat group.
 
+# Weekly Meeting - 20221110
+
+## 1. What we completed this week:
+
+1. Export version beihai introduction article
+2. Export funtion list of version beihai
+3. Output RSU CRUD and intersection warning test cases
+4. Walkthrough test framework demo
+5. Organize map json file fields
+6. Determine millimeter wave radar data format
+7. Bugs fix:
+    - Mosaics appear after a period of video playback
+    - The data sent by RSE is not displayed on the car by cloud control occasionally
+    - Solve the problem of no video playback when there is a continuous and stable rtsp video stream
+
+## 2. Activities In progress:
+
+1. Version B release related
+    - Execute the test case completely.
+    - Output the releases document.
+    - Improve the user manual.
+    - Release Beihai version
+2. Bugs fix:
+    - Video stream error alert to distinguish between slow network speed and bugs
+3. Merge Edge view and Center view codes
+4. The front-end engineer writes test code according to the test case
+5. Map generation
+    - Output documents to guide how to add maps
+6. Access to millimeter wave radar data
+7. Analog transmission of millimeter wave radar data
+
+## 3. Wish list:
+
+1. Slack meeting program 
 
 # Weekly Meeting - 20221103
 
