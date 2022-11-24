@@ -26,7 +26,7 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
     
 1. Automated test code writing
     - CRUD for device management
-2. Update product roadmap
+2. Update OpenV2X roadmap
 3. API design for intersections in Dandelion
 4. Omega merges centerview and edgeview
     - CenterView function merged into Omega
