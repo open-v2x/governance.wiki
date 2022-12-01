@@ -6,6 +6,33 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 2. Weekly meeting: The TSC conduct a weekly meeting every Thursday 14:00 UTC+8
 3. Ping us @OpenV2X社区助手 in the community wechat group.
 
+# Weekly Meeting - 20221201
+
+## 1. What we completed this week:
+
+1. Automated test code writing
+    - CRUD for device management
+    - CRUD for O&M management
+2. Update OpenV2X roadmap
+3. API design for intersections in Dandelion
+4. Omega merges centerview and edgeview
+    - Edgeview function merged into Omega
+5. Improve the design of the new menu
+6. Publish articles related to map data
+7. Prepare data related to retrograde algorithm
+
+## 2. Activities In progress:
+    
+1. Omega merges centerview and edgeview
+    - CenterView function merged into Omega
+2. Congestion event algorithm sharing
+3. API optimization for map management
+4. Realization of retrograde algorithm
+
+## 3. Wish list:
+
+1. Slack meeting program 
+
 # Weekly Meeting - 20221124
 
 ## 1. What we completed this week:
