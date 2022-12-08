@@ -6,6 +6,42 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 2. Weekly meeting: The TSC conduct a weekly meeting every Thursday 14:00 UTC+8
 3. Ping us @OpenV2X社区助手 in the community wechat group.
 
+
+# Weekly Meeting - 20221208
+
+## 1. What we completed this week:
+
+1. Omega merges centerview and edgeview
+    - edgeview function merged into Omega
+2. Congestion event algorithm sharing
+3. API optimization for map management
+4. Automated test code writing
+    - CRUD for RSU log
+    - CRUD for RSU information query
+5. Intersection management function
+    - Intersection Design Synchronization Meeting
+    - Increase the intersection field for radar, camera and other equipment
+    - Modify the RSU interface and add RSU screening
+6. Openv2x community discussion
+
+## 2. Activities In progress:
+    
+1. Organize and summarize the existing algorithm development input and output stream formats.
+2. Prepare congestion algorithm data
+3. Map generation function
+    - Map adaptation
+5. Intersection management function
+    - user can enter the operation control center through the intersection
+6. Omega merges centerview and edgeview
+    - Project code integration
+8. Algorithm configuration function
+    - Improve the message queue interface, according to the algorithm version selected by the user.
+    - Design the algorithm configuration page.
+
+## 3. Wish list:
+
+1. Slack meeting program 
+
 # Weekly Meeting - 20221201
 
 ## 1. What we completed this week:
