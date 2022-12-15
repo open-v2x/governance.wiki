@@ -7,6 +7,33 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 3. Ping us @OpenV2X社区助手 in the community wechat group.
 
 
+# Weekly Meeting - 20221215
+
+## 1. What we completed this week:
+
+1. Organize and summarize the existing algorithm development input and output stream formats.
+2. Prepare congestion algorithm data
+3. Map generation function
+    - Map adaptation
+4. Omega merges centerview and edgeview
+    - Completely execute a test case
+5. Algorithm configuration function
+    - Design the algorithm configuration page.
+    
+## 2. Activities In progress:
+    
+1. Implementation of congestion algorithm
+2. Reverse data preparation
+3. Intersection management function
+    - user can enter the operation control center through the intersection
+4. Output intersection management test cases for functional testing
+5. Algorithm configuration function
+    - Improve the message queue interface, according to the algorithm version selected by the user.
+
+## 3. Wish list:
+
+1. Slack meeting program 
+
 # Weekly Meeting - 20221208
 
 ## 1. What we completed this week:
