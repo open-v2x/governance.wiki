@@ -6,6 +6,40 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 2. Weekly meeting: The TSC conduct a weekly meeting every Thursday 14:00 UTC+8
 3. Ping us @OpenV2X社区助手 in the community wechat group.
 
+# Weekly Meeting - 20221222
+
+## 1. What we completed this week:
+
+1. Map configuration function optimization
+    - Output test cases
+2. Crossing management
+    - Output test cases
+3. Design Event Management - Congestion Algorithm Page
+4. Algorithm configuration function
+    - Improve the message queue interface, according to the algorithm version selected by the user.
+5. Omega Bug fix
+    - RSU equipment, camera, radar, laser radar, signal light, installation area address selection to the intersection
+    - Click Device Management to report an error
+    - Error in display field of laser radar
+    - Longitude and latitude fields can be added for RSU device details
+
+## 2. Activities In progress:
+    
+1. Algorithm configuration function
+    - Algorithm selection table structure redesign
+    - Front end page display algorithm
+2. Omega Bug fix
+    - RSU, camera and radar equipment disable/enable api interface modification
+3. Map generation function
+    - Map front display
+    - Carry out functional test according to test cases
+    - Algorithm longitude and latitude data is obtained from map.json file
+4. Crossing management
+    - Carry out functional test according to test cases
+
+## 3. Wish list:
+
+1. Slack meeting program 
 
 # Weekly Meeting - 20221215
 
