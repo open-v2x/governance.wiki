@@ -6,6 +6,36 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 2. Weekly meeting: The TSC conduct a weekly meeting every Thursday 14:00 UTC+8
 3. Ping us @OpenV2X社区助手 in the community wechat group.
 
+# Weekly Meeting - 20221229
+
+## 1. What we completed this week:
+
+1. Algorithm configuration function
+    - Algorithm selection table structure redesign
+    - Add new version function page design to the algorithm configuration page
+2. Omega Bug fix
+    - RSU, camera and radar equipment disable/enable api interface modification
+    - No pop-up prompt for wrong login username
+    - The semaphore management field is missing
+3. The RSE simulator sends retrograde events.
+4. The RSE simulator sends congestion events.
+
+## 2. Activities In progress:
+    
+1. Algorithm configuration function
+    - Front end page display algorithm
+2. Omega Bug fix
+3. Map generation function
+    - Map front display
+    - Carry out functional test according to test cases
+    - Algorithm longitude and latitude data is obtained from map.json file
+4. Realization of retrograde algorithm
+5. Organize the signal light data format
+
+## 3. Wish list:
+
+1. Slack meeting program 
+
 # Weekly Meeting - 20221222
 
 ## 1. What we completed this week:
