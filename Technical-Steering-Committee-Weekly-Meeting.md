@@ -6,6 +6,31 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 2. Weekly meeting: The TSC conduct a weekly meeting every Thursday 14:00 UTC+8
 3. Ping us @OpenV2X社区助手 in the community wechat group.
 
+# Weekly Meeting - 20230112
+
+## 1. What we completed this week:
+   
+1. Crossing management
+    - Carry out functional test according to test cases
+2. Implement the retrograde algorithm
+3. Implement congestion algorithm
+4. Algorithm configuration：Functional testing based on test cases
+5. Design the green wave speed guide event management page
+6. Bug fixes
+
+## 2. Activities In progress:
+
+1. Map generation function
+    - Map front display
+    - Carry out functional test according to test cases
+2. Optimize the large screen page
+3. Bug fixes
+4. Enter the big screen from the intersection, user can see the car
+
+## 3. Wish list:
+
+1. Slack meeting program 
+
 # Weekly Meeting - 20230105
 
 ## 1. What we completed this week:
