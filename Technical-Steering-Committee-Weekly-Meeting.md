@@ -21,7 +21,7 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 3. Map management function
     - Output automated test cases
 4. Output product architecture diagram
-5. Press Release Updates
+5. Update a news
 6. Congestion event
     - [Frontend] Congested car labeling
     - [Frontend] Event Management - Congestion
