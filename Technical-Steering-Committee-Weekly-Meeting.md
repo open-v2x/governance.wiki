@@ -6,6 +6,32 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 2. Weekly meeting: The TSC conduct a weekly meeting every Thursday 14:00 UTC+8
 3. Ping us @OpenV2X社区助手 in the community wechat group.
 
+# Weekly Meeting - 20230302
+
+## 1. What we completed this week:
+
+1. Vehicles move slowly
+    - [Frontend] Event Management - Retrograde Page
+    - BUG fixes
+2. Vehicle speeding
+    - [Frontend] Event Management - Speeding Page
+    - BUG fixes
+3. [Frontend] Optimize the monitoring overview page
+4. Adjust camera list style
+5. [Design] Combination of intersection management and map configuration
+6. Service Guide
+
+## 2. Activities In progress:
+
+1. Lidar Object Detection Algorithm
+2. Pre-research multi-sensor data fusion
+3. [Frontend] Add a simulated intersection
+4. [Frontend] Add service guide
+5. Add speeding/slow traffic signs to the car
+
+## 3. Wish list:
+
+1. Slack meeting program 
 
 # Weekly Meeting - 20230223
 
