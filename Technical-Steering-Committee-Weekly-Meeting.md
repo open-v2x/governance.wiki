@@ -19,7 +19,7 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 3. [Frontend] Optimize the monitoring overview page
 4. Adjust camera list style
 5. [Design] Combination of intersection management and map configuration
-6. Service Guide
+6. [Design] Service Guide
 
 ## 2. Activities In progress:
 
