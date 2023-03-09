@@ -6,6 +6,37 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 2. Weekly meeting: The TSC conduct a weekly meeting every Thursday 14:00 UTC+8
 3. Ping us @OpenV2X社区助手 in the community wechat group.
 
+
+# Weekly Meeting - 20230309
+
+## 1. What we completed this week:
+
+1. OpenV2X multi-edge node prototype design
+2. Organize and update Columbia Roadmap
+3. Update a news.    
+4. Output algorithm platform design diagram documents and architecture diagrams.
+5. Optimize intersection management
+    - Merge intersection and MAP configuration pages.
+    - Merge intersection and MAP configuration interface.
+6. Service Guide
+    - [Frontend] Add service guide
+    - [Frontend] Add a global Setting button.
+
+## 2. Activities In progress:
+
+1. Lidar Object Detection Algorithm
+2. Multi-edge node test case
+3. Multi-edge node front-end page transformation
+4. Multi-edge node API design and edge-to-center authentication
+5. Optimize intersection management
+    - Add the button to enter the intersection.
+6. Service Guide
+    - Add a specific service guide page.
+
+## 3. Wish list:
+
+1. Slack meeting program 
+
 # Weekly Meeting - 20230302
 
 ## 1. What we completed this week:
@@ -27,7 +58,7 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 2. Pre-research multi-sensor data fusion
 3. [Frontend] Add a simulated intersection
 4. [Frontend] Add service guide
-5. Add speeding/slow traffic signs to the car
+5. [Frontend]Add speeding/slow traffic signs to the car
 
 ## 3. Wish list:
 
