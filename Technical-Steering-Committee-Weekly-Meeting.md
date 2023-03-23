@@ -6,6 +6,31 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 2. Weekly meeting: The TSC conduct a weekly meeting every Thursday 14:00 UTC+8
 3. Ping us @OpenV2X社区助手 in the community wechat group.
 
+# Weekly Meeting - 20230323
+
+## 1. What we completed this week:
+
+1. Deploy OpenPCDet containerized
+2. Test the slow/overspeed algorithm
+3. Remove the association between the device and the intersection
+    - dandelion
+    - cerebrum
+    - omega
+4. Multi-edge deployment install.sh script update
+5. Update Service Guide Prototype
+6. Optimize the service guide page
+
+## 2. Activities In progress:
+
+1. Optimize algorithm logic
+2. Draw a simulated intersection car
+3. Optimizing Lidar Target Detection Algorithm
+4. BUG Fixes
+
+## 3. Wish list:
+
+1. Slack meeting program 
+
 # Weekly Meeting - 20230316
 
 ## 1. What we completed this week:
