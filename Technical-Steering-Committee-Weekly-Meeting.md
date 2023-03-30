@@ -6,6 +6,29 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 2. Weekly meeting: The TSC conduct a weekly meeting every Thursday 14:00 UTC+8
 3. Ping us @OpenV2X社区助手 in the community wechat group.
 
+# Weekly Meeting - 20230330
+
+## 1. What we completed this week:
+
+1. Fix vehicle slow moving event bug
+2. Optimizing Lidar Target Detection Algorithm
+    - Refactor pointcloud inference service
+3. The relevant codes of simulated intersection registration are moved to install.sh
+4. Optimize algorithm logic
+5. Design the prototype of the edge site management interface
+6. Optimize device management page
+
+## 2. Activities In progress:
+
+1. Organize the omega project documentation
+2. Draw a simulated intersection car
+3. Modify install.sh to support multi-node deployment
+4. BUG Fixes
+
+## 3. Wish list:
+
+1. Slack meeting program 
+
 # Weekly Meeting - 20230323
 
 ## 1. What we completed this week:
