@@ -6,6 +6,30 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 2. Weekly meeting: The TSC conduct a weekly meeting every Thursday 14:00 UTC+8
 3. Ping us @OpenV2X社区助手 in the community wechat group.
 
+# Weekly Meeting - 20230406
+
+## 1. What we completed this week:
+
+1. Organize the omega project documentation
+2. Update a news
+3. Modify install.sh to support multi-node deployment
+4. BUG Fixes
+    - Edge registration to the center often fails
+    -Editing the map, uploading a new bitmap failed
+5. Organize requirements documents and sync to GitHub
+6. Update omega repository documentation
+
+## 2. Activities In progress:
+
+1. Update simulated intersection data
+2. Update test case
+3. Nginx forwarding code logic increases judgment of edge/center
+4. BUG Fixes
+
+## 3. Wish list:
+
+1. Slack meeting program 
+
 # Weekly Meeting - 20230330
 
 ## 1. What we completed this week:
