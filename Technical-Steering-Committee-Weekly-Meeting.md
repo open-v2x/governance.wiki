@@ -15,7 +15,7 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 3. Modify install.sh to support multi-node deployment
 4. BUG Fixes
     - Edge registration to the center often fails
-    -Editing the map, uploading a new bitmap failed
+    - Editing the map, uploading a new bitmap failed
 5. Organize requirements documents and sync to GitHub
 6. Update omega repository documentation
 
