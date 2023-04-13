@@ -6,6 +6,26 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 2. Weekly meeting: The TSC conduct a weekly meeting every Thursday 14:00 UTC+8
 3. Ping us @OpenV2X社区助手 in the community wechat group.
 
+# Weekly Meeting - 20230413
+
+## 1. What we completed this week:
+
+1. Update Algorithm Platform Requirements Document
+2. Update Edge Site Management Requirements Documentation
+3. Update test case
+4. Nginx forwarding code logic increases judgment of edge/center
+
+## 2. Activities In progress:
+
+1. The cerebrum acquisition algorithm configuration is changed to obtain from the api interface of dandelion
+2. Openv2x/lidar with openpcdet repo cicd 
+3. Cerebrum reads mqtt configuration from environment variables
+4. Leishi all-in-one device management requirements document
+
+## 3. Wish list:
+
+1. Slack meeting program 
+
 # Weekly Meeting - 20230406
 
 ## 1. What we completed this week:
