@@ -6,6 +6,26 @@ If you would like to discuss or give feedback to TSC, you can reach out to us in
 2. Weekly meeting: The TSC conduct a weekly meeting every Thursday 14:00 UTC+8
 3. Ping us @OpenV2X社区助手 in the community wechat group.
 
+# Weekly Meeting - 20230601
+
+## 1. What we completed this week:
+
+1. **Release OpenV2X Columbia version**
+2. Retrograde algorithm supports calling external processes
+3. Convert the coordinates output by centernet algorithm
+4. Openv2x/lidar with openpcdet repo cicd
+5. Update v2x-quick-install.md and v2x-quick-start.md
+6. Update OpenV2X Columbia version article 
+
+## 2. Activities In progress:
+
+1. Optimizing the algorithm for simulating intersections
+2. Optimize the front-end interface of the algorithm platform
+
+## 3. Wish list:
+
+1. Slack meeting program 
+
 # Weekly Meeting - 20230511
 
 ## 1. What we completed this week:
